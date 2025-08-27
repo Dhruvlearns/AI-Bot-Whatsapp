@@ -1,0 +1,26 @@
+# ## Dependencies ##
+/node_modules
+
+# ## Security ##
+
+.env
+
+# ## Session Data ##
+
+.wwebjs_auth/
+.wwebjs_cache
+
+# ## Logs ##
+
+*.log
+npm-debug.log*
+
+# ## Operating System Files ##
+
+.DS_Store
+Thumbs.db
+
+# ## Editor and IDE Directories ##
+
+.vscode/
+.idea/
